@@ -1,0 +1,113 @@
+{
+  "week_start": "2026-12-14",
+  "status": "pending_approval",
+  "generated_at": "2026-12-16T18:37:03",
+  "posts": [
+    {
+      "date": "2026-12-14",
+      "weekday": "segunda",
+      "slot": "story",
+      "items": [
+        {
+          "file": "99.mp4",
+          "type": "video",
+          "folder": "Stories novos (Canva pág. 71 a 162)/VIDEOS",
+          "drive_folder_id": "1PaWX4cbekmDz4tyAU0304n7Elleh8M3u"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "terca",
+      "slot": "story",
+      "items": [
+        {
+          "file": "104.jpg",
+          "type": "image",
+          "folder": "Stories novos (Canva pág. 71 a 162)/FOTOS",
+          "drive_folder_id": "1teRlOUOZf6Y16yy-ydwP-mQws1Cr32eZ"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "quarta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "138.jpg",
+          "type": "image",
+          "folder": "Stories novos (Canva pág. 71 a 162)/FOTOS",
+          "drive_folder_id": "1teRlOUOZf6Y16yy-ydwP-mQws1Cr32eZ"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "quinta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "114.mp4",
+          "type": "video",
+          "folder": "Stories novos (Canva pág. 71 a 162)/VIDEOS",
+          "drive_folder_id": "1PaWX4cbekmDz4tyAU0304n7Elleh8M3u"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "sexta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "155.jpg",
+          "type": "image",
+          "folder": "Stories novos (Canva pág. 71 a 162)/FOTOS",
+          "drive_folder_id": "1teRlOUOZf6Y16yy-ydwP-mQws1Cr32eZ"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "sexta",
+      "slot": "feed",
+      "items": [
+        {
+          "file": "IMG_7986.heic",
+          "folder": "Junho 26"
+        },
+        {
+          "file": "IMG_9097.HEIC",
+          "folder": "Julho 26"
+        },
+        {
+          "file": "IMG_2076.jpg",
+          "folder": "Abril 26"
+        },
+        {
+          "file": "IMG_4862.heic",
+          "folder": "Maio 26"
+        },
+        {
+          "file": "IMG_0141.HEIC",
+          "folder": "Agosto 26"
+        }
+      ],
+      "caption_text": "✨ Maki Sushi te espera hoje! Vem conferir tudo o que a gente preparou com cuidado especialmente pra você.\n\n📍 Rua Hermógenes Edgard Portes, 113 - Pedreira\n⏰ Segunda a quinta, 19h às 22h30 · sexta e sábado, 19h às 23h30"
+    },
+    {
+      "date": "2026-12-19",
+      "weekday": "sabado",
+      "slot": "story",
+      "items": [
+        {
+          "file": "122.mp4",
+          "type": "video",
+          "folder": "Stories novos (Canva pág. 71 a 162)/VIDEOS",
+          "drive_folder_id": "1PaWX4cbekmDz4tyAU0304n7Elleh8M3u"
+        }
+      ]
+    }
+  ]
+}
